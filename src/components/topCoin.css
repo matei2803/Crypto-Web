@@ -1,0 +1,75 @@
+
+.slider-container {
+    padding: 20px; 
+    margin: 0 auto; 
+    max-width: 1200px; 
+  }
+  
+  .slick-slide > div {
+    padding: 10px; 
+    margin-bottom: 20px; 
+  }
+  
+  .slick-slide img {
+    width: 100%;
+    height: auto; 
+  }
+
+  .slider-container h1 {
+    text-align: center;
+    padding-bottom: 30px;
+  }
+  
+  .slick-slide h3 {
+    color: #333; 
+    text-align: center; 
+    margin-bottom: 5px; 
+  }
+  
+  .slick-slide p {
+    color: #666; 
+    text-align: center;
+    font-weight: bold; 
+  }
+
+  .error-message {
+    color: #ff4d4f;
+    background-color: #181818; 
+    padding: 20px; 
+    margin: 20px; 
+    border: 1px solid #ffa4a2; 
+    border-radius: 8px; 
+    text-align: center; 
+    font-size: 16px; 
+}
+
+
+  
+ 
+@media (max-width: 800px) {
+    .slider-container {
+        padding: 30px; 
+    }
+
+    .slick-slide > div {
+        padding: 5px; 
+        margin-bottom: 10px; 
+    }
+
+    .slick-slide img {
+        width: 100%; 
+    }
+
+    .slick-slide h3 {
+        font-size: 0px;
+    }
+
+    .slick-slide p {
+        font-size: 0px; 
+    }
+    .slider-container h1 {
+        text-align: center;
+        padding-bottom: 20px;
+        font-size: 20px;
+      }
+}
